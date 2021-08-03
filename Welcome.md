@@ -1,3 +1,3 @@
 Welcome to the DraimMenu wiki!
 
-Visit the Discord for more support or to visit the community: 
+Visit our [Discord server](https://discord.gg/TqERqrrBjE) if you need help or for finding the same cool creators
